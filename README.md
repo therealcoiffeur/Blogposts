@@ -2,6 +2,7 @@
 
 | Title | Website |
 |-------|---------|
+| C111110: Running an implant inside binaries signed by Jamf (Jamf Compliance Editor 2.0.1) | therealcoiffeur.com |
 | C111101: Last Mistral AI's Vibe Remote Code Execution (CVE-2026-116843) | therealcoiffeur.com |
 | C111100: New Mistral AI's Vibe Remote Code Execution (CVE-2026-93993) | therealcoiffeur.com |
 | C111011: Mistral AI's Vibe Remote Code Execution (CVE-2026-67623) | therealcoiffeur.com |
